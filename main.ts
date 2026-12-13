@@ -2,7 +2,7 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 const line =
-  "The config isn't for Hello World — it's so future-me can change the greeting without another 400-line pull request.";
+  "It's not 400 lines for Hello World — it's 400 lines so the next agent knows exactly which line to blame.";
 
 mkdirSync("output", { recursive: true });
 writeFileSync("output/entry.txt", line + "\n", "utf8");
